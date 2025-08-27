@@ -1,0 +1,31 @@
+.bg-pastel {
+    background: #F5CBCB;
+}
+
+.text-color {
+    color: blue;
+}
+
+.text-whites {
+    color: blue !important;
+}
+.text-whites:hover {
+    color: white !important;
+}
+
+.version-dropdown .btn {
+      background-color: #CFE2FF; /* Purple background */
+      color: blue; /* White text */
+      border: none;
+      font-weight: bold;
+    }
+    .version-dropdown .btn:hover {
+      background-color: white; /* Slightly darker purple on hover */
+    }
+
+    .text-pink {
+        color: pink;
+    }
+    .text-green {
+        color:  green;
+    }
